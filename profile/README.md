@@ -1,12 +1,5 @@
-## Hi there 👋
+# 알로하팩토리 AX
 
-<!--
+[알로하팩토리](https://www.aloha-corp.com/)의 AX(AI Transformation) 조직입니다. 게임을 만들고 운영하는 팀들이 AI로 일할 수 있도록 사내 AI 플랫폼과 팀별 AI 도구를 만듭니다.
 
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+이 조직의 저장소는 사내 전용으로 비공개입니다.
